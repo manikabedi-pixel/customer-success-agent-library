@@ -1,0 +1,88 @@
+{
+  "scenario_name": "conflicting_evidence",
+  "description": "Two verified observations for the same milestone and timestamp disagree.",
+  "synthetic": true,
+  "activation_definition_id": "analytics_activation",
+  "activation_definition_version": "1.0",
+  "assessed_at": "2026-12-05T12:00:00+00:00",
+  "context": {
+    "deal_id": "synthetic-analytics-demo-001",
+    "customer_name": "Fictional Analytics Demo Customer",
+    "activation_started_at": "2026-11-28T12:00:00Z",
+    "onboarding_completed_at": null,
+    "customer_goals": [
+      "Reduce manual reporting effort",
+      "Improve visibility into business performance",
+      "Enable data-driven business decisions"
+    ],
+    "onboarding_summary": "Synthetic onboarding context for an analytics SaaS customer.",
+    "known_dependencies": [],
+    "known_blockers": [],
+    "source_references": [
+      "synthetic_activation_context"
+    ]
+  },
+  "evidence": [
+    {
+      "evidence_id": "E001",
+      "deal_id": "synthetic-analytics-demo-001",
+      "evidence_type": "product_event",
+      "evidence_key": "data_source_connected",
+      "value": 1.0,
+      "observed_at": "2026-11-30T12:00:00Z",
+      "source": "synthetic_product_usage",
+      "source_reference": "synthetic://activation/E001",
+      "description": null,
+      "verified": true
+    },
+    {
+      "evidence_id": "E002",
+      "deal_id": "synthetic-analytics-demo-001",
+      "evidence_type": "product_event",
+      "evidence_key": "dashboard_published",
+      "value": 1.0,
+      "observed_at": "2026-12-02T12:00:00Z",
+      "source": "synthetic_product_usage",
+      "source_reference": "synthetic://activation/E002",
+      "description": null,
+      "verified": true
+    },
+    {
+      "evidence_id": "E003",
+      "deal_id": "synthetic-analytics-demo-001",
+      "evidence_type": "manual_confirmation",
+      "evidence_key": "first_business_value_confirmed",
+      "value": 1.0,
+      "observed_at": "2026-12-03T12:00:00Z",
+      "source": "synthetic_product_usage",
+      "source_reference": "synthetic://activation/E003",
+      "description": null,
+      "verified": true
+    },
+    {
+      "evidence_id": "E004",
+      "deal_id": "synthetic-analytics-demo-001",
+      "evidence_type": "product_metric",
+      "evidence_key": "additional_team_members_invited",
+      "value": 3.0,
+      "observed_at": "2026-12-04T12:00:00Z",
+      "source": "synthetic_product_usage",
+      "source_reference": "synthetic://activation/E004",
+      "description": null,
+      "verified": true
+    },
+    {
+      "evidence_id": "E005",
+      "deal_id": "synthetic-analytics-demo-001",
+      "evidence_type": "product_event",
+      "evidence_key": "dashboard_published",
+      "value": 0.0,
+      "observed_at": "2026-12-02T12:00:00Z",
+      "source": "synthetic_product_usage",
+      "source_reference": "synthetic://activation/E005",
+      "description": null,
+      "verified": true
+    }
+  ],
+  "expected_activation_status": "in_progress"
+}

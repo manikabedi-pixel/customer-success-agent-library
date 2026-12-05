@@ -1,0 +1,76 @@
+{
+  "scenario_name": "crm_not_started",
+  "description": "Fictional CRM activation scenario: crm_not_started",
+  "synthetic": true,
+  "activation_definition_id": "crm_activation",
+  "activation_definition_version": "1.0",
+  "assessed_at": "2026-12-05T12:00:00+00:00",
+  "context": {
+    "deal_id": "synthetic-crm-demo-001",
+    "customer_name": "Fictional CRM Demo Customer",
+    "activation_started_at": "2026-11-25T12:00:00Z",
+    "onboarding_completed_at": null,
+    "customer_goals": [
+      "Organise fictional sales opportunities.",
+      "Establish a structured sales pipeline.",
+      "Improve visibility into sales activity."
+    ],
+    "onboarding_summary": "Fictional CRM onboarding scenario created exclusively for automated testing.",
+    "known_dependencies": [],
+    "known_blockers": [],
+    "source_references": [
+      "synthetic_crm_context"
+    ]
+  },
+  "evidence": [
+    {
+      "evidence_id": "CRM-E001",
+      "deal_id": "synthetic-crm-demo-001",
+      "evidence_type": "product_event",
+      "evidence_key": "sales_pipeline_created",
+      "value": 0.0,
+      "observed_at": "2026-11-27T12:00:00Z",
+      "source": "synthetic_crm_product_usage",
+      "source_reference": "synthetic://crm/CRM-E001",
+      "description": null,
+      "verified": true
+    },
+    {
+      "evidence_id": "CRM-E002",
+      "deal_id": "synthetic-crm-demo-001",
+      "evidence_type": "product_metric",
+      "evidence_key": "contacts_imported",
+      "value": 0.0,
+      "observed_at": "2026-11-29T12:00:00Z",
+      "source": "synthetic_crm_product_usage",
+      "source_reference": "synthetic://crm/CRM-E002",
+      "description": null,
+      "verified": true
+    },
+    {
+      "evidence_id": "CRM-E003",
+      "deal_id": "synthetic-crm-demo-001",
+      "evidence_type": "product_event",
+      "evidence_key": "qualified_opportunity_created",
+      "value": 0.0,
+      "observed_at": "2026-12-01T12:00:00Z",
+      "source": "synthetic_crm_product_usage",
+      "source_reference": "synthetic://crm/CRM-E003",
+      "description": null,
+      "verified": true
+    },
+    {
+      "evidence_id": "CRM-E004",
+      "deal_id": "synthetic-crm-demo-001",
+      "evidence_type": "product_event",
+      "evidence_key": "pipeline_report_generated",
+      "value": 0.0,
+      "observed_at": "2026-12-03T12:00:00Z",
+      "source": "synthetic_crm_product_usage",
+      "source_reference": "synthetic://crm/CRM-E004",
+      "description": null,
+      "verified": true
+    }
+  ],
+  "expected_activation_status": "not_started"
+}

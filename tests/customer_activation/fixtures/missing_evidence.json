@@ -1,0 +1,27 @@
+{
+  "scenario_name": "missing_evidence",
+  "description": "Customer context exists, but product usage evidence is unavailable.",
+  "synthetic": true,
+  "activation_definition_id": "analytics_activation",
+  "activation_definition_version": "1.0",
+  "assessed_at": "2026-12-05T12:00:00+00:00",
+  "context": {
+    "deal_id": "synthetic-analytics-demo-001",
+    "customer_name": "Fictional Analytics Demo Customer",
+    "activation_started_at": "2026-11-28T12:00:00Z",
+    "onboarding_completed_at": null,
+    "customer_goals": [
+      "Reduce manual reporting effort",
+      "Improve visibility into business performance",
+      "Enable data-driven business decisions"
+    ],
+    "onboarding_summary": "Synthetic onboarding context for an analytics SaaS customer.",
+    "known_dependencies": [],
+    "known_blockers": [],
+    "source_references": [
+      "synthetic_activation_context"
+    ]
+  },
+  "evidence": [],
+  "expected_activation_status": "not_assessable"
+}

@@ -1,0 +1,50 @@
+{
+  "activation_definition_id": "crm_activation",
+  "version": "1.0",
+  "product_name": "Synthetic CRM Platform",
+  "product_category": "crm",
+  "description": "Activation is achieved when a customer establishes a sales pipeline and creates their first qualified opportunity.",
+  "target_days_to_activation": 21,
+  "milestones": [
+    {
+      "milestone_id": "M001",
+      "name": "Create sales pipeline",
+      "required": true,
+      "evidence_type": "product_event",
+      "evidence_key": "sales_pipeline_created",
+      "operator": "gte",
+      "threshold": 1,
+      "weight": 1
+    },
+    {
+      "milestone_id": "M002",
+      "name": "Import customer contacts",
+      "required": true,
+      "evidence_type": "product_metric",
+      "evidence_key": "contacts_imported",
+      "operator": "gte",
+      "threshold": 10,
+      "weight": 1
+    },
+    {
+      "milestone_id": "M003",
+      "name": "Create first qualified opportunity",
+      "required": true,
+      "evidence_type": "product_event",
+      "evidence_key": "qualified_opportunity_created",
+      "operator": "gte",
+      "threshold": 1,
+      "weight": 3
+    },
+    {
+      "milestone_id": "M004",
+      "name": "Generate first pipeline report",
+      "required": false,
+      "evidence_type": "product_event",
+      "evidence_key": "pipeline_report_generated",
+      "operator": "gte",
+      "threshold": 1,
+      "weight": 1
+    }
+  ]
+}

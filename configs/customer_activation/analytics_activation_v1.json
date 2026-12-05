@@ -1,0 +1,54 @@
+{
+  "activation_definition_id": "analytics_activation",
+  "version": "1.0",
+  "product_name": "Synthetic Analytics Platform",
+  "product_category": "analytics",
+  "description": "Activation is achieved when a customer connects a data source, publishes a dashboard, and confirms that the dashboard supports a business decision.",
+  "target_days_to_activation": 14,
+  "milestones": [
+    {
+      "milestone_id": "M001",
+      "name": "Connect first data source",
+      "description": "At least one data source has been successfully connected.",
+      "required": true,
+      "evidence_type": "product_event",
+      "evidence_key": "data_source_connected",
+      "operator": "gte",
+      "threshold": 1,
+      "weight": 1
+    },
+    {
+      "milestone_id": "M002",
+      "name": "Publish first dashboard",
+      "description": "At least one dashboard has been successfully published.",
+      "required": true,
+      "evidence_type": "product_event",
+      "evidence_key": "dashboard_published",
+      "operator": "gte",
+      "threshold": 1,
+      "weight": 2
+    },
+    {
+      "milestone_id": "M003",
+      "name": "Confirm first business value",
+      "description": "A customer representative confirms that a dashboard has supported a business decision.",
+      "required": true,
+      "evidence_type": "manual_confirmation",
+      "evidence_key": "first_business_value_confirmed",
+      "operator": "eq",
+      "threshold": 1,
+      "weight": 3
+    },
+    {
+      "milestone_id": "M004",
+      "name": "Invite additional team members",
+      "description": "At least three additional team members have been invited.",
+      "required": false,
+      "evidence_type": "product_metric",
+      "evidence_key": "additional_team_members_invited",
+      "operator": "gte",
+      "threshold": 3,
+      "weight": 1
+    }
+  ]
+}
